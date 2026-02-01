@@ -1,0 +1,171 @@
+.container,
+.container-nav {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.btn-outline {
+  padding: 10px 22px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+  display: inline-block;
+  font-size: 0.95rem;
+  border: 2px solid var(--glass-border);
+  color: var(--text);
+  background: transparent;
+}
+.btn-outline:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+.page-header {
+  padding: 140px 0 60px;
+  text-align: center;
+}
+.page-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+.gradient-text {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.page-subtitle {
+  color: var(--text-muted);
+  font-size: 1.2rem;
+}
+.activities-section {
+  padding: 40px 0 80px;
+}
+.activities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 25px;
+}
+.activity-card {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: 20px;
+  padding: 30px;
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: relative;
+}
+.activity-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--primary);
+  box-shadow: 0 10px 30px rgba(99, 102, 241, 0.2);
+}
+.activity-card.inscrit {
+  border-color: var(--success);
+}
+.inscrit-badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: rgba(16, 185, 129, 0.15);
+  border: 1px solid var(--success);
+  color: var(--success);
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.activity-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+}
+.activity-header h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text);
+  flex: 1;
+}
+.activity-badge {
+  font-size: 1.8rem;
+}
+.activity-desc {
+  color: var(--text-muted);
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+.activity-details {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px 0;
+  border-top: 1px solid var(--glass-border);
+  border-bottom: 1px solid var(--glass-border);
+}
+.detail-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.detail-icon {
+  font-size: 1.2rem;
+}
+.detail-item span:last-child {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+.activity-actions {
+  display: flex;
+  gap: 12px;
+}
+.btn-subscribe,
+.btn-unsubscribe {
+  padding: 12px 24px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+  display: inline-block;
+  text-align: center;
+  flex: 1;
+  font-size: 0.95rem;
+}
+.btn-subscribe {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: white;
+  border: none;
+}
+.btn-unsubscribe {
+  background: rgba(239, 68, 68, 0.1);
+  border: 2px solid rgba(239, 68, 68, 0.3);
+  color: var(--danger);
+}
+.btn-subscribe:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(99, 102, 241, 0.5);
+}
+.btn-unsubscribe:hover {
+  background: rgba(239, 68, 68, 0.2);
+  border-color: var(--danger);
+}
+.footer {
+  padding: 40px 0;
+  text-align: center;
+  border-top: 1px solid var(--glass-border);
+  margin-top: 60px;
+}
+.footer-content {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+@media (max-width: 768px) {
+  .page-title {
+    font-size: 2.5rem;
+  }
+  .activities-grid {
+    grid-template-columns: 1fr;
+  }
+}

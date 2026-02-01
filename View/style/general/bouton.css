@@ -1,0 +1,514 @@
+/*Début bouton activite.php (admin)*/
+/* Bouton supprimer */
+.supprimer {
+  background-color: #ff4000;
+  border-radius: 12px;
+  color: #000;
+  cursor: pointer;
+  font-weight: bold;
+  padding: 10px 15px;
+  text-align: center;
+  transition: 200ms;
+  width: 40%;
+  box-sizing: border-box;
+  border: 0;
+  font-size: 16px;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+.supprimer:not(:disabled):hover,
+.supprimer:not(:disabled):focus {
+  outline: 0;
+  background: #eb2d2d;
+  box-shadow:
+    0 0 0 2px rgba(0, 0, 0, 0.2),
+    0 3px 8px 0 rgba(0, 0, 0, 0.15);
+}
+
+.supprimer:disabled {
+  filter: saturate(0.2) opacity(0.5);
+  -webkit-filter: saturate(0.2) opacity(0.5);
+  cursor: not-allowed;
+}
+
+/* ------------------------------------------------------------------------------------------- */
+/* bouton modifier */
+.modifier {
+  background-color: #fff000;
+  border-radius: 12px;
+  color: #000;
+  cursor: pointer;
+  font-weight: bold;
+  padding: 10px 15px;
+  text-align: center;
+  transition: 200ms;
+  width: 40%;
+  box-sizing: border-box;
+  border: 0;
+  font-size: 16px;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+.modifier:not(:disabled):hover,
+.modifier:not(:disabled):focus {
+  outline: 0;
+  background: #f4e603;
+  box-shadow:
+    0 0 0 2px rgba(0, 0, 0, 0.2),
+    0 3px 8px 0 rgba(0, 0, 0, 0.15);
+}
+
+.modifier:disabled {
+  filter: saturate(0.2) opacity(0.5);
+  -webkit-filter: saturate(0.2) opacity(0.5);
+  cursor: not-allowed;
+}
+
+/*fin bouton activite.php (admin)*/
+/* ----------------------------------------------------------------------------- */
+.button_act {
+  --main-focus: #2d8cf0;
+  --font-color: #dedede;
+  --bg-color-sub: #222;
+  --bg-color: #323232;
+  --main-color: #dedede;
+  position: relative;
+  width: 150px;
+  height: 40px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  border: 2px solid var(--main-color);
+  box-shadow: 4px 4px var(--main-color);
+  background-color: var(--bg-color);
+  border-radius: 10px;
+  overflow: hidden;
+  text-decoration: none;
+}
+
+.button_act,
+.button__icon,
+.button__act {
+  transition: all 0.3s;
+}
+
+.button_act .button__act {
+  transform: translateX(25px);
+  color: var(--font-color);
+  font-weight: 600;
+}
+
+.button_act .button__icon {
+  position: absolute;
+  transform: translateX(109px);
+  height: 100%;
+  width: 39px;
+  background-color: var(--bg-color-sub);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.button_act .svg {
+  width: 20px;
+  stroke: var(--main-color);
+}
+
+.button_act:hover {
+  background: var(--bg-color);
+}
+
+.button_act:hover .button__text {
+  color: transparent;
+}
+
+.button_act:hover .button__icon {
+  width: 148px;
+  transform: translateX(0);
+}
+
+.button_act:active {
+  transform: translate(3px, 3px);
+  box-shadow: 0px 0px var(--main-color);
+}
+
+/* ----------------------------------------------------------------------------- */
+.button_membre {
+  --main-focus: #2d8cf0;
+  --font-color: #dedede;
+  --bg-color-sub: #222;
+  --bg-color: #323232;
+  --main-color: #dedede;
+  position: relative;
+  width: 150px;
+  height: 40px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  border: 2px solid var(--main-color);
+  box-shadow: 4px 4px var(--main-color);
+  background-color: var(--bg-color);
+  border-radius: 10px;
+  overflow: hidden;
+  text-decoration: none;
+}
+
+.button_membre,
+.button__icon,
+.button__membre {
+  transition: all 0.3s;
+}
+
+.button_membre .button__membre {
+  transform: translateX(25px);
+  color: var(--font-color);
+  font-weight: 600;
+}
+
+.button_membre .button__icon {
+  position: absolute;
+  transform: translateX(109px);
+  height: 100%;
+  width: 39px;
+  background-color: var(--bg-color-sub);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.button_membre .svg {
+  width: 20px;
+  stroke: var(--main-color);
+}
+
+.button_membre:hover {
+  background: var(--bg-color);
+}
+
+.button_membre:hover .button__membre {
+  color: transparent;
+}
+
+.button_membre:hover .button__icon {
+  width: 148px;
+  transform: translateX(0);
+}
+
+.button_membre:active {
+  transform: translate(3px, 3px);
+  box-shadow: 0px 0px var(--main-color);
+}
+
+/* --------------------------------------------------------------- */
+/*Bouton icon supprimer*/
+.button {
+  background-color: transparent;
+  position: relative;
+  border: none;
+}
+
+.icon {
+  transform: scale(1.2);
+  transition: 0.2s linear;
+  fill: rgb(255, 255, 255);
+}
+
+.button:hover::after {
+  visibility: visible;
+  opacity: 1;
+  top: -160%;
+}
+
+/* --------------------------------------------------------- */
+.button_retour {
+  display: flex;
+  height: 2.5em;
+  width: 100px;
+  align-items: center;
+  justify-content: center;
+  background-color: #eeeeee4b;
+  border-radius: 3px;
+  letter-spacing: 1px;
+  transition: all 0.2s linear;
+  cursor: pointer;
+  border: none;
+  background: #fff;
+  margin-left: 10px;
+}
+
+.button_retour > svg {
+  margin-right: 5px;
+  margin-left: 5px;
+  font-size: 20px;
+  transition: all 0.4s ease-in;
+}
+
+.button_retour:hover > svg {
+  font-size: 1.2em;
+  transform: translateX(-5px);
+}
+
+.button_retour:hover {
+  transform: translateY(-2px);
+}
+
+/* --------------------------------------------------------------- */
+/*Bouton envoie publier_act.php*/
+.envoie {
+  font-size: 17px;
+  padding: 0.5em 2em;
+  border: transparent;
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+  background: dodgerblue;
+  color: white;
+  border-radius: 4px;
+}
+
+.envoie:hover {
+  background: rgb(2, 0, 36);
+  background: linear-gradient(
+    90deg,
+    rgba(30, 144, 255, 1) 0%,
+    rgba(0, 212, 255, 1) 100%
+  );
+}
+
+.envoie:active {
+  transform: translate(0em, 0.2em);
+}
+
+.envoie-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+/* --------------------------------------------------------------- */
+/* Bouton activite et envoie de publier_act.php */
+.envoie-activite-container {
+  display: flex;
+  margin-top: 20px;
+  margin-left: 50px;
+}
+
+.envoie {
+  font-size: 17px;
+  padding: 0.5em 1em;
+  border: transparent;
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+  background: dodgerblue;
+  color: white;
+  border-radius: 4px;
+  margin-right: 20px;
+}
+
+.envoie:hover {
+  background: rgb(2, 0, 36);
+  background: linear-gradient(
+    90deg,
+    rgba(30, 144, 255, 1) 0%,
+    rgba(0, 212, 255, 1) 100%
+  );
+}
+
+.envoie:active {
+  transform: translate(0em, 0.2em);
+}
+
+.envoie-act {
+  font-size: 17px;
+  padding: 0.5em 1em;
+  border: transparent;
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+  background: dodgerblue;
+  color: white;
+  border-radius: 4px;
+}
+
+.envoie-act:hover {
+  background: rgb(2, 0, 36);
+  background: linear-gradient(
+    90deg,
+    rgba(30, 144, 255, 1) 0%,
+    rgba(0, 212, 255, 1) 100%
+  );
+}
+
+.envoie-act:active {
+  transform: translate(0em, 0.2em);
+}
+
+/* -------------------------------- */
+
+.user-actions {
+  display: flex;
+  align-items: center;
+}
+
+/* Style pour le bouton "Bannir le membre" */
+button.noselect {
+  cursor: pointer;
+  width: 75px;
+  height: 25px;
+  background: red;
+  border: none;
+  border-radius: 5px;
+  box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.15);
+  color: white;
+  background: #e62222;
+  transition: 200ms;
+  position: relative;
+  margin-right: 10px;
+}
+
+button.noselect .text {
+  transform: translateX(15px);
+  color: white;
+  font-weight: bold;
+}
+
+button.noselect .icon {
+  position: absolute;
+  transform: translateX(55px);
+  height: 30px;
+  width: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+button.noselect svg {
+  width: 10px;
+  fill: #eee;
+}
+
+button.noselect:hover {
+  background: #ff0000c4;
+}
+
+button.noselect:hover .text {
+  color: transparent;
+}
+
+button.noselect:hover .icon {
+  width: 75px;
+  border-left: none;
+  transform: translateX(0);
+}
+
+button.noselect:focus {
+  outline: none;
+}
+
+/* Style pour le lien "Modifier" */
+a {
+  color: #2d8cf0;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* ------------------------------------------------------------------------------------ */
+/* bouton explorer */
+.bn3637 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.2rem 0.4rem;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  text-align: center;
+  text-decoration: none;
+  color: #efede3;
+  backface-visibility: hidden;
+  border: 0.3rem solid transparent;
+  border-radius: 0.2rem;
+  margin-top: 10px;
+  transition: 2s ease;
+}
+
+.bn37 {
+  border-color: transparent;
+  background-color: #fff;
+  color: #000;
+  transition: transform 0.2s cubic-bezier(0.235, 0, 0.05, 0.95);
+}
+
+.bn37:hover {
+  transform: perspective(1px) scale3d(1.044, 1.044, 1) translateZ(0) !important;
+}
+
+/* ----------------------------------------------------------------------------------- */
+/*Bouton "<- retour"*/
+.bn1234 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.2rem 0.4rem;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  text-align: center;
+  text-decoration: none;
+  color: #efede3;
+  backface-visibility: hidden;
+  border: 0.3rem solid transparent;
+  border-radius: 0.2rem;
+  margin-left: 10px;
+  margin-top: 10px;
+  transition: 2s ease;
+}
+
+.bn34 {
+  border-color: transparent;
+  background-color: #fff;
+  color: #000;
+  margin-bottom: 20px;
+  transition: transform 0.2s cubic-bezier(0.235, 0, 0.05, 0.95);
+}
+
+.bn34:hover {
+  transform: perspective(1px) scale3d(1.044, 1.044, 1) translateZ(0) !important;
+}
+
+.btn-outline,
+.btn-primary,
+.btn-ghost {
+  padding: 10px 22px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+  display: inline-block;
+}
+
+.btn-outline {
+  border: 2px solid var(--glass-border);
+  color: var(--text);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: white;
+  border: none;
+}
+
+.btn-ghost {
+  border: 2px solid var(--glass-border);
+  background: var(--glass);
+  color: var(--text);
+}
+
+.btn-outline:hover,
+.btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(99, 102, 241, 0.5);
+}

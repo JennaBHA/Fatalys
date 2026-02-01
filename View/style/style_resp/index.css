@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200&display=swap');
+
+/* Géneral*/
+* {
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    outline:none;
+}
+
+body {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.index_resp {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+    background-image: url("https://images.unsplash.com/photo-1591824353737-61237487acf4?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-size: 100%;
+    position: relative;
+     font-size: 18px;
+}
+
+.index_resp::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.822); 
+}
+
+.index_resp p {
+    font-size: 20px;
+}
+.index{
+    height: 100vh;
+}
+
+.index_resp-content {
+    max-width: 500px;
+    z-index: 1;
+}
+
+.index-content {
+    background-color: #000;
+    max-width: 1000px;
+    z-index: 1;
+    margin-top: 10px;
+    margin-left: 20vh;
+}
+
+.index-content h2 {
+    padding: 2px;
+    font-size: 32px;
+}
+
+.index_resp {
+    height: 100vh;
+    font-size: 28px;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+    position: relative; 
+    background-attachment: fixed; 
+    background-repeat: no-repeat; 
+    background-size: cover; 
+}
+
+.index_resp-content h1 {
+    color: #fff;
+    font-size: 25px;
+}
+
+.index_resp-content b {
+    color: #88bcff;
+    font-size: 20px;
+}
+
+.index-content h1{
+    font-size: 30px;
+  }
