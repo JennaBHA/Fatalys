@@ -3,9 +3,9 @@
 -- https://www.phpmyadmin.net/
 --
 -- Hôte : 127.0.0.1
--- Généré le : ven. 26 avr. 2024 à 00:21
+-- Généré le : mar. 03 fév. 2026 à 13:47
 -- Version du serveur : 10.4.32-MariaDB
--- Version de PHP : 8.0.30
+-- Version de PHP : 8.2.12
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 START TRANSACTION;
@@ -45,20 +45,18 @@ CREATE TABLE `activite` (
 --
 
 INSERT INTO `activite` (`id`, `titre`, `description`, `heure`, `date`, `responsable`, `max_participants`, `participants`, `horaire`, `id_responsable`) VALUES
-(9, 'karaoké héhé', 'Chant pour tous le monde', '13:00:00', '2023-11-05', 1, NULL, 3, NULL, 5),
-(45, 'Foot', 'Terrain de sport ', '14:00:00', '2023-01-18', 1, NULL, 0, NULL, NULL),
-(46, 'foot de rue', 'foot de rue ', '12:23:00', '1111-11-11', 1, NULL, 0, NULL, NULL),
-(59, 'ssss', 'ssss', '22:11:00', '2024-04-25', 1, NULL, 0, NULL, 5),
-(60, 'ssss', 'ssss', '18:21:00', '2024-04-25', 1, NULL, 0, NULL, 5),
-(61, 'sss', 'sss', '21:18:00', '2024-04-10', 1, NULL, 0, NULL, 5),
-(62, 'sss', 'sss', '21:18:00', '2024-04-10', 1, NULL, 0, NULL, 5),
-(63, 'sss', 'sss', '18:23:00', '2024-04-11', 1, NULL, 0, NULL, 6),
-(64, 'sss', 'sss', '18:23:00', '2024-04-11', 1, NULL, 0, NULL, 6),
-(65, 'sss', 'sss', '18:23:00', '2024-04-11', 1, NULL, 0, NULL, 6),
-(66, 'ZZZ', 'ZZZ', '18:25:00', '2024-04-26', 1, NULL, 0, NULL, 5),
-(67, 'ZZZ', 'ZZZ', '18:25:00', '2024-04-26', 1, NULL, 0, NULL, 5),
-(68, 'ZZZ', 'ZZZ', '18:25:00', '2024-04-26', 1, NULL, 0, NULL, 5),
-(69, 'bb', 'bb', '18:33:00', '2024-04-25', 1, NULL, 0, NULL, 5);
+(1, 'Atelier Cuisine Méditerranéenne', 'Découvrez les secrets de la cuisine méditerranéenne avec notre chef professionnel. Au programme : préparation de mezze, tajine et pâtisseries orientales.', '14:00:00', '2026-02-15', 0, 20, 15, NULL, 1),
+(2, 'Yoga Matinal en Plein Air', 'Séance de yoga pour tous niveaux dans le parc municipal. Apportez votre tapis et profitez d\'un moment de détente et de bien-être.', '08:00:00', '2026-02-18', 0, 30, 22, NULL, 2),
+(3, 'Conférence : Intelligence Artificielle et Société', 'Intervention du Dr. Martin Rousseau sur les enjeux éthiques et sociaux de l\'IA. Débat et questions-réponses avec le public.', '18:30:00', '2026-02-20', 0, 100, 78, NULL, 3),
+(4, 'Initiation à la Photographie Numérique', 'Apprenez les bases de la photographie : composition, exposition, lumière. Sortie pratique dans le quartier historique.', '10:00:00', '2026-02-22', 0, 15, 12, NULL, 4),
+(5, 'Tournoi de Tennis de Table', 'Compétition amicale ouverte à tous les niveaux. Inscription sur place. Lots à gagner pour les trois premiers.', '15:00:00', '2026-02-25', 0, 32, 28, NULL, 5),
+(6, 'Atelier d\'Écriture Créative', 'Libérez votre créativité à travers des exercices d\'écriture ludiques et inspirants. Animé par l\'auteure Sophie Lefebvre.', '16:00:00', '2026-02-27', 0, 12, 10, NULL, 6),
+(7, 'Soirée Karaoké Rétro', 'Chantez vos tubes préférés des années 80, 90 et 2000 dans une ambiance conviviale. Système son professionnel et catalogue de plus de 5000 chansons.', '20:00:00', '2026-02-28', 0, 50, 38, NULL, 7),
+(8, 'Cours de Danse Salsa', 'Initiation à la salsa cubaine avec notre professeur diplômé. Pas besoin de partenaire, venez seul(e) ou accompagné(e).', '19:00:00', '2026-03-01', 0, 40, 35, NULL, 8),
+(9, 'Randonnée Découverte de la Forêt', 'Parcours de 12 km à travers la forêt domaniale avec un guide naturaliste. Observation de la faune et de la flore locales.', '09:00:00', '2026-03-05', 0, 25, 20, NULL, 9),
+(10, 'Atelier Poterie pour Débutants', 'Découvrez le tournage et le modelage de l\'argile. Repartez avec votre création. Matériel fourni.', '14:30:00', '2026-03-08', 0, 10, 8, NULL, 10),
+(11, 'Projection-Débat : Documentaire Environnement', 'Visionnage du documentaire \"Notre Planète Demain\" suivi d\'un échange avec l\'association EcoAction locale.', '20:30:00', '2026-03-10', 0, 80, 65, NULL, 11),
+(12, 'Cours de Cuisine Végétarienne', 'Apprenez à cuisiner des plats végétariens savoureux et équilibrés. Dégustation en fin de cours.', '17:00:00', '2026-03-12', 0, 16, 14, NULL, 1);
 
 -- --------------------------------------------------------
 
@@ -78,7 +76,31 @@ CREATE TABLE `inscription` (
 --
 
 INSERT INTO `inscription` (`id`, `participant_id`, `activite_id`, `etat`) VALUES
-(3, 32, 9, 'en attente');
+(1, 1, 1, 'confirmée'),
+(2, 2, 1, 'confirmée'),
+(3, 3, 2, 'confirmée'),
+(4, 4, 2, 'confirmée'),
+(5, 5, 3, 'confirmée'),
+(6, 6, 3, 'en attente'),
+(7, 7, 4, 'confirmée'),
+(8, 8, 5, 'confirmée'),
+(9, 9, 5, 'confirmée'),
+(10, 10, 6, 'confirmée'),
+(11, 11, 7, 'confirmée'),
+(12, 12, 7, 'confirmée'),
+(13, 13, 8, 'confirmée'),
+(14, 14, 8, 'en attente'),
+(15, 15, 9, 'confirmée'),
+(16, 16, 10, 'confirmée'),
+(17, 17, 11, 'confirmée'),
+(18, 18, 12, 'confirmée'),
+(19, 1, 7, 'confirmée'),
+(20, 2, 8, 'confirmée'),
+(21, 3, 1, 'annulée'),
+(22, 4, 3, 'confirmée'),
+(23, 5, 5, 'confirmée'),
+(24, 6, 6, 'confirmée'),
+(25, 7, 9, 'confirmée');
 
 -- --------------------------------------------------------
 
@@ -98,7 +120,8 @@ CREATE TABLE `membre` (
 
 INSERT INTO `membre` (`id`, `pseudo`, `mdp`) VALUES
 (1, 'admin', 'admin123'),
-(2, 'responsable', 'admin');
+(2, 'resp_activites', 'resp2026'),
+(3, 'coord_evenements', 'coord2026');
 
 -- --------------------------------------------------------
 
@@ -121,7 +144,26 @@ CREATE TABLE `participant` (
 --
 
 INSERT INTO `participant` (`id`, `nom`, `prenom`, `role`, `mail`, `mdp`, `telephone`) VALUES
-(32, 'BENHADJ', 'jenna', '', 'jenna@gmail.com', 'dff47fbb88ecd8e72ae626dbf47d919b55dff935', 101010101);
+(1, 'MARTIN', 'Sophie', 'participant', 'sophie.martin@email.fr', '5baa61e4c9b93f3f0682250b6cf8331b7ee68fd8', 601234567),
+(2, 'BERNARD', 'Lucas', 'participant', 'lucas.bernard@email.fr', '5baa61e4c9b93f3f0682250b6cf8331b7ee68fd8', 602345678),
+(3, 'DUBOIS', 'Emma', 'participant', 'emma.dubois@email.fr', '5baa61e4c9b93f3f0682250b6cf8331b7ee68fd8', 603456789),
+(4, 'THOMAS', 'Léo', 'participant', 'leo.thomas@email.fr', '5baa61e4c9b93f3f0682250b6cf8331b7ee68fd8', 604567890),
+(5, 'PETIT', 'Camille', 'participant', 'camille.petit@email.fr', '5baa61e4c9b93f3f0682250b6cf8331b7ee68fd8', 605678901),
+(6, 'ROBERT', 'Antoine', 'participant', 'antoine.robert@email.fr', '5baa61e4c9b93f3f0682250b6cf8331b7ee68fd8', 606789012),
+(7, 'RICHARD', 'Chloé', 'participant', 'chloe.richard@email.fr', '5baa61e4c9b93f3f0682250b6cf8331b7ee68fd8', 607890123),
+(8, 'DURAND', 'Hugo', 'participant', 'hugo.durand@email.fr', '5baa61e4c9b93f3f0682250b6cf8331b7ee68fd8', 608901234),
+(9, 'MOREAU', 'Léa', 'participant', 'lea.moreau@email.fr', '5baa61e4c9b93f3f0682250b6cf8331b7ee68fd8', 609012345),
+(10, 'LAURENT', 'Nathan', 'participant', 'nathan.laurent@email.fr', '5baa61e4c9b93f3f0682250b6cf8331b7ee68fd8', 610123456),
+(11, 'SIMON', 'Manon', 'participant', 'manon.simon@email.fr', '5baa61e4c9b93f3f0682250b6cf8331b7ee68fd8', 611234567),
+(12, 'MICHEL', 'Tom', 'participant', 'tom.michel@email.fr', '5baa61e4c9b93f3f0682250b6cf8331b7ee68fd8', 612345678),
+(13, 'LEFEVRE', 'Sarah', 'participant', 'sarah.lefevre@email.fr', '5baa61e4c9b93f3f0682250b6cf8331b7ee68fd8', 613456789),
+(14, 'LEROY', 'Jules', 'participant', 'jules.leroy@email.fr', '5baa61e4c9b93f3f0682250b6cf8331b7ee68fd8', 614567890),
+(15, 'GARCIA', 'Inès', 'participant', 'ines.garcia@email.fr', '5baa61e4c9b93f3f0682250b6cf8331b7ee68fd8', 615678901),
+(16, 'DAVID', 'Mathis', 'participant', 'mathis.david@email.fr', '5baa61e4c9b93f3f0682250b6cf8331b7ee68fd8', 616789012),
+(17, 'BERTRAND', 'Louise', 'participant', 'louise.bertrand@email.fr', '5baa61e4c9b93f3f0682250b6cf8331b7ee68fd8', 617890123),
+(18, 'ROUX', 'Noah', 'participant', 'noah.roux@email.fr', '5baa61e4c9b93f3f0682250b6cf8331b7ee68fd8', 618901234),
+(19, 'VINCENT', 'Alice', 'participant', 'alice.vincent@email.fr', '5baa61e4c9b93f3f0682250b6cf8331b7ee68fd8', 619012345),
+(20, 'FOURNIER', 'Gabriel', 'participant', 'gabriel.fournier@email.fr', '5baa61e4c9b93f3f0682250b6cf8331b7ee68fd8', 620123456);
 
 -- --------------------------------------------------------
 
@@ -134,6 +176,32 @@ CREATE TABLE `participation` (
   `participant_id` int(11) NOT NULL,
   `activite_id` int(11) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Déchargement des données de la table `participation`
+--
+
+INSERT INTO `participation` (`id`, `participant_id`, `activite_id`) VALUES
+(1, 1, 1),
+(2, 2, 1),
+(3, 3, 2),
+(4, 4, 2),
+(5, 5, 3),
+(6, 7, 4),
+(7, 8, 5),
+(8, 9, 5),
+(9, 10, 6),
+(10, 11, 7),
+(11, 12, 7),
+(12, 13, 8),
+(13, 15, 9),
+(14, 16, 10),
+(15, 17, 11),
+(16, 18, 12),
+(17, 1, 7),
+(18, 2, 8),
+(19, 4, 3),
+(20, 5, 5);
 
 -- --------------------------------------------------------
 
@@ -154,32 +222,17 @@ CREATE TABLE `responsable` (
 --
 
 INSERT INTO `responsable` (`id`, `nom`, `prenom`, `role`, `mdp`) VALUES
-(5, 'jenna', 'jenna', 'responsable', '$2y$10$0krpxbFE1fqmYNAIGF68KOt9bKSDGGQG1q5R1sJhYvqi6E2sKL0K6'),
-(6, 'jenna', 'jenna', 'responsable', '$2y$10$Wr1wox5GbbpI6vFJnUJxfuqf0bGqfPmpaZfBm4S89/7waipd4ZpK.'),
-(8, 'jenna', 'jenna', 'responsable', '$2y$10$sXPxk21an9E9zKUcSgpfJe5L7JZNqh1OxNeei5jIbnM//26YQdwBC'),
-(9, 'jenna', 'jenna', 'responsable', '$2y$10$6jlGgAvySSlzQo3FZMuPqOjUF0ecifREPJS46qVijMtk/UlZusC8q'),
-(10, 'jenna', 'jenna', 'responsable', '$2y$10$Z.XHRXEr2m/Rqw/lN6nsUetpC9FztIvRHeiJU.KkESPsWlrq9.dza'),
-(11, 'jenna', 'jenna', 'responsable', '$2y$10$odVERtA3vtp7PljWjdx/buzm16zQnivK74.hGfDm1JFZOMt1sHl2a'),
-(12, 'jenna', 'jenna', 'responsable', '$2y$10$otdXT/AjwQ7d9CczI8IMyeDL.F3cAa5ughO4UJff99a1/t.9KFZwK'),
-(13, 'jenna', 'jenna', 'responsable', '$2y$10$2K6hE.lsBbw3Mmogq7VmBu4d0.133yz6u7g7/OgKnKAamYg2nsSMW'),
-(14, 'jenna', 'jenna', 'responsable', '$2y$10$sUteA.yKr5wWmVHO8QOsIuj/fc0F6F88dwkm0UW/spiSJ81jUDjza'),
-(15, 'jenna', 'jenna', 'responsable', '$2y$10$H8BsjhjTQzV7uuk2Snxw1uk0TVNGsbAwLsqk0.CQQAk.LjMkE0nc2'),
-(16, 'jenna', 'jenna', 'responsable', '$2y$10$46YYqFJIB/7JCFwxtP4euuLLdRkngWTztwVINQ3jhax0TllXuAitq'),
-(17, 'jenna', 'jenna', 'responsable', '$2y$10$HcnEWUkUAqpdRU1H1QvhRe.Nu4Z8w9Cby9oLBJXEZj9HsrkZN4C4y'),
-(18, 'jenna', 'jenna', 'responsable', '$2y$10$lW4eXMMJYYVmMAS8UJ0BvOO/eP0wwPxut0Z6dMECRD3SpDcMbwoxO'),
-(19, 'jenna', 'jenna', 'responsable', '$2y$10$itvW3BWB7xa5pTucHA0Kzur5YSIySQwEXcv0T17ODIt5sQ8bU4hRC'),
-(20, 'jenna', 'jenna', 'responsable', '$2y$10$H6GhP0868uiWQtrN5UEC5ehsWKC1FNuFWHsPQuXj8mRo24gLvUUiC'),
-(21, 'jenna', 'jenna', 'responsable', '$2y$10$5p9xbDZ67gBciI4CPr/kqO1NVecZynGTiK9e4o/.83hNS.psK./J2'),
-(22, 'jenna', 'jenna', 'responsable', '$2y$10$A9CJKXcsn7OTrS84krsIpeRV3o14b/mOifPUEXdDBRCouxINUOW16'),
-(23, 'jenna', 'jenna', 'responsable', '$2y$10$rXb.IYXsTYJYbRdRSJZFY./1UYLmcMYY6B4jdd2jgEEuDHMvnoxtm'),
-(24, 'jenna', 'jenna', 'responsable', '$2y$10$JREtpJNnWvj2Ehaymqa8pOkpdL.JxlyWDQqJ5nOWaRllyHx9zFktG'),
-(25, 'jenna', 'jenna', 'responsable', '$2y$10$/nHMeDXeYgWKuYFfx92mru2OjEHqCP/zbaSmzyqaORcKHCkScZqvm'),
-(26, 'jenna', 'jenna', 'responsable', '$2y$10$ysa.c/u19BJ7.yWTyKt0mOktx6gPU91RoZzBuFyKl6DTBA.sjhqIG'),
-(27, 'jenna', 'jenna', 'responsable', '$2y$10$gZM9CSsysHC8XhYWkpgpruV/FS5uzMS.WQ1RzyREqgaDSKzsLkKWO'),
-(28, 'jenna', 'jenna', 'responsable', '$2y$10$HkOuOZBAWyFRruXnJCK5AuZ7zXnCV9k8wdRU8T8vSyydeIjw9AcbG'),
-(32, 'bonjour', 'bonjour', '', '$2y$10$8gNuZ9kzYkogf.Uk3Juk9.uN.jH4qJHQmlmgX4Fd12/f5yu8Kf01y'),
-(33, 'BEN HADJ AMOR', 'Jenna', '', '$2y$10$GAmcPp6Wjbgj5GrbdmTtWe43DIMZKI0JrmyTmzQPSEteqytkJZvnO'),
-(35, 'rose', 'rose', '', '$2y$10$QoF5ozNjNIbe82x38MogE.fFxRyd9YoYCH3nVZgSQazjNfZ0jAk1.');
+(1, 'ROUSSEAU', 'Marie', 'responsable_activite', '8cb2237d0679ca88db6464eac60da96345513964'),
+(2, 'BONNET', 'Pierre', 'responsable_activite', '8cb2237d0679ca88db6464eac60da96345513964'),
+(3, 'GIRARD', 'Christine', 'responsable_activite', '8cb2237d0679ca88db6464eac60da96345513964'),
+(4, 'ANDRE', 'François', 'responsable_activite', '8cb2237d0679ca88db6464eac60da96345513964'),
+(5, 'MERCIER', 'Isabelle', 'responsable_activite', '8cb2237d0679ca88db6464eac60da96345513964'),
+(6, 'BLANC', 'Stéphane', 'responsable_activite', '8cb2237d0679ca88db6464eac60da96345513964'),
+(7, 'GUERIN', 'Nathalie', 'responsable_activite', '8cb2237d0679ca88db6464eac60da96345513964'),
+(8, 'BOYER', 'Julien', 'responsable_activite', '8cb2237d0679ca88db6464eac60da96345513964'),
+(9, 'GARNIER', 'Sylvie', 'responsable_activite', '8cb2237d0679ca88db6464eac60da96345513964'),
+(10, 'CHEVALIER', 'Marc', 'responsable_activite', '8cb2237d0679ca88db6464eac60da96345513964'),
+(11, 'FRANCOIS', 'Valérie', 'responsable_activite', '8cb2237d0679ca88db6464eac60da96345513964');
 
 -- --------------------------------------------------------
 
@@ -225,7 +278,6 @@ ALTER TABLE `participation`
   ADD KEY `participant_id` (`participant_id`),
   ADD KEY `activite_id` (`activite_id`);
 
-
 --
 -- Index pour la table `responsable`
 --
@@ -247,32 +299,31 @@ ALTER TABLE `role`
 -- AUTO_INCREMENT pour la table `activite`
 --
 ALTER TABLE `activite`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=70;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=13;
 
 --
 -- AUTO_INCREMENT pour la table `inscription`
 --
 ALTER TABLE `inscription`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=5;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=26;
 
 --
 -- AUTO_INCREMENT pour la table `participant`
 --
 ALTER TABLE `participant`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=37;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=21;
 
 --
 -- AUTO_INCREMENT pour la table `participation`
 --
 ALTER TABLE `participation`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
-
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=21;
 
 --
 -- AUTO_INCREMENT pour la table `responsable`
 --
 ALTER TABLE `responsable`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=36;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=12;
 
 --
 -- AUTO_INCREMENT pour la table `role`
